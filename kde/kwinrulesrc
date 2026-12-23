@@ -1,0 +1,10 @@
+[7befe919-603b-45e3-8aed-2242e644fdd9]
+Description=linusware over fullscreen
+layer=popup
+layerrule=2
+wmclass=linusware_menu
+wmclasscomplete=false
+wmclassmatch=1
+
+[General]
+Order=7befe919-603b-45e3-8aed-2242e644fdd9

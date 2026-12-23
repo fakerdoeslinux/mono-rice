@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "",
+                "Name": "splicer scorn"
+            }
+        ],
+        "Category": "Plasma Theme",
+        "Description": "Monochrome dark as dark can get with dark red accents and sharp corners.",
+        "EnabledByDefault": true,
+        "Id": "ObsidianSigil",
+        "License": "GPLv3",
+        "Name": "ObsidianSigil",
+        "Version": "1.0.0",
+        "Website": ""
+    },
+    "X-Plasma-API": "6.0"
+}
