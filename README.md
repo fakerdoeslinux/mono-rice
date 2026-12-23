@@ -1,4 +1,4 @@
-# faker-rice-kde
+# MonoRice (`mono-rice`)
 
 My KDE Plasma 6 Linux rice (CachyOS / Wayland) — monochrome **BlackGlass** + **MonochromeBlur** aesthetic with **Iosevka Nerd Font**, **YAMIS** icons, **volantes_cursors**, and matching terminal/shell configs.
 
@@ -14,7 +14,7 @@ My KDE Plasma 6 Linux rice (CachyOS / Wayland) — monochrome **BlackGlass** + *
 | **Panel Layout** | Bottom panel, 38px thick, centered icon task manager with CachyOS Kickoff, system tray & digital clock (`2560x1080`) |
 | **Icon Theme** | `YAMIS` *(not bundled — ~30 MB, install separately)* |
 | **Cursor Theme** | `volantes_cursors` *(install separately)* |
-| **Font** | `Iosevka Nerd Font` / `Iosevka Nerd Font Mono` *(not bundled — install separately)* |
+| **Font** | `Iosevka Nerd Font` / `Iosevka Nerd Font Mono` *(bundled in `fonts/iosevka/`)* |
 | **Terminal** | Ghostty (pure `#000000` background) |
 | **Shell** | Fish + Fastfetch (`cachyos_small` logo) |
 
@@ -27,6 +27,7 @@ My KDE Plasma 6 Linux rice (CachyOS / Wayland) — monochrome **BlackGlass** + *
 ├── fastfetch/        # Fastfetch config.jsonc
 ├── fish/             # Fish shell config.fish (excludes fish_variables)
 ├── fontconfig/       # Fontconfig rules (fonts.conf)
+├── fonts/            # Bundled Iosevka Nerd Font Mono (Regular, Bold, Italic, BoldItalic)
 ├── ghostty/          # Ghostty terminal config
 ├── gtk-3.0/          # GTK 3 settings, CSS, and assets
 ├── gtk-4.0/          # GTK 4 settings and CSS
@@ -42,8 +43,8 @@ My KDE Plasma 6 Linux rice (CachyOS / Wayland) — monochrome **BlackGlass** + *
 > **Tip:** Back up your own dotfiles or let `install.sh` create a timestamped backup automatically in `~/.local/share/kde-rice-backup-<timestamp>/`.
 
 ```bash
-git clone https://github.com/fakerdoeslinux/faker-rice-kde.git
-cd faker-rice-kde
+git clone https://github.com/fakerdoeslinux/mono-rice.git
+cd mono-rice
 chmod +x install.sh
 ./install.sh
 ```
@@ -54,10 +55,9 @@ After installing, **log out and log back in** (or run `plasmashell --replace &` 
 
 To match the setup completely, install:
 
-1. **Iosevka Nerd Font** (e.g., `ttf-iosevka-nerd` or from [Nerd Fonts](https://www.nerdfonts.com/))
-2. **YAMIS icon theme** (from KDE Store / GitHub)
-3. **volantes_cursors** (from KDE Store / AUR `volantes-cursors-git`)
-4. **Ghostty**, **Fish**, and **Fastfetch** (optional, for the terminal/shell configs)
+1. **YAMIS icon theme** (from KDE Store / GitHub — not bundled, ~30 MB)
+2. **volantes_cursors** (from KDE Store / AUR `volantes-cursors-git`)
+3. **Ghostty**, **Fish**, and **Fastfetch** (optional, for the terminal/shell configs)
 
 ## Related
 

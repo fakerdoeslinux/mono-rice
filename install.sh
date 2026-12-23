@@ -35,17 +35,24 @@ for f in "$REPO_DIR/kde/"*; do
   sed "s|__HOME__|$HOME|g" "$f" > "$HOME/.config/$name"
 done
 
-echo "==> Installing color schemes, Aurorae themes, Plasma themes, and wallpapers..."
+echo "==> Installing color schemes, Aurorae themes, Plasma themes, fonts, and wallpapers..."
 mkdir -p \
   "$HOME/.local/share/color-schemes" \
   "$HOME/.local/share/aurorae/themes" \
   "$HOME/.local/share/plasma/desktoptheme" \
+  "$HOME/.local/share/fonts/iosevka" \
   "$HOME/.local/share/wallpapers"
 
 cp -a "$REPO_DIR/color-schemes/." "$HOME/.local/share/color-schemes/"
 cp -a "$REPO_DIR/aurorae/." "$HOME/.local/share/aurorae/themes/"
 cp -a "$REPO_DIR/plasma-themes/." "$HOME/.local/share/plasma/desktoptheme/"
+cp -a "$REPO_DIR/fonts/iosevka/." "$HOME/.local/share/fonts/iosevka/"
 cp -a "$REPO_DIR/wallpapers/." "$HOME/.local/share/wallpapers/"
+
+if command -v fc-cache >/dev/null 2>&1; then
+  echo "==> Refreshing font cache..."
+  fc-cache -f "$HOME/.local/share/fonts/iosevka"
+fi
 
 echo "==> Installing GTK, Ghostty, Fastfetch, Fish, and Fontconfig..."
 mkdir -p \
@@ -68,5 +75,5 @@ echo "Done! Your previous configs were backed up to:"
 echo "  $BACKUP_DIR"
 echo ""
 echo "Next steps:"
-echo "  1. Install optional external assets: Iosevka Nerd Font, YAMIS icons, volantes_cursors"
+echo "  1. Install optional external assets: YAMIS icons, volantes_cursors"
 echo "  2. Log out and log back in to KDE Plasma (Wayland) so all changes take effect."
